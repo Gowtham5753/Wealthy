@@ -1,20 +1,123 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+Wealthy is a modern web application designed to help users manage, track, and analyze their financial activities in one place. It provides an intuitive interface and powerful features to simplify personal and business financial management.
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+## 🚀 Features
 
-View your app in AI Studio: https://ai.studio/apps/873b3d5d-ff21-4b32-901e-c422e6c3f8e4
+- 📊 Expense & Income Tracking
+- 📈 Financial Insights & Analytics
+- 🔐 Secure Data Handling
+- 🌐 Responsive UI for all devices
+- ⚡ Fast performance with modern frontend tools
+- 🧠 Smart organization of financial data
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## 🛠️ Tech Stack
+
+- **Frontend:** React + Vite
+- **Backend:** Node.js / TypeScript
+- **Styling:** CSS / Tailwind (if used)
+- **Build Tool:** Vite
+- **Package Manager:** npm
+
+---
+
+## 📁 Project Structure
+
+```
+
+wealthy/
+├── src/                # Main application source code
+│   ├── components/
+│   ├── pages/
+│   ├── App.tsx
+│   └── main.tsx
+├── public/
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
+
+````
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/wealthy.git
+cd wealthy
+````
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Run development server
+
+```bash
+npm run dev
+```
+
+### 4. Build for production
+
+```bash
+npm run build
+```
+
+---
+
+## 🌍 Deployment
+
+This project can be deployed using:
+
+* Netlify
+* Vercel
+* GitHub Pages
+
+### Netlify Settings
+
+* **Build Command:** `npm run build`
+* **Publish Directory:** `dist`
+
+---
+
+## 🔑 Environment Variables
+
+Create a `.env` file in the root:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+Example usage in project:
+See 
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repo
+2. Create a new branch
+3. Commit your changes
+4. Push and open a PR
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Gowtham Raju**
+
+* GitHub: [https://github.com/Gowtham5753](https://github.com/Gowtham5753)
